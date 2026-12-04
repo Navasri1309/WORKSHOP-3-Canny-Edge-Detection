@@ -52,5 +52,5 @@ The output displays:
 The Canny algorithm detects the boundaries of objects and displays the edges in white against a black background.
 
 
-## 10. Conclusion
+## 6. Conclusion
 The Canny Edge Detection algorithm was successfully implemented using Python and OpenCV. It detects the edges and boundaries of objects effectively. Different threshold values affect the number of edges detected and the clarity of the output.
